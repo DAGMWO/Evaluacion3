@@ -1,0 +1,17 @@
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.Form1.resources
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.Properties.Resources.resources
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.csproj.GenerateResource.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.AssemblyInfoInputs.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.AssemblyInfo.cs
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.csproj.CoreCompileInputs.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\bin\Debug\net8.0-windows\Evaluacion3.exe
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\bin\Debug\net8.0-windows\Evaluacion3.deps.json
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\bin\Debug\net8.0-windows\Evaluacion3.runtimeconfig.json
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\bin\Debug\net8.0-windows\Evaluacion3.dll
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\bin\Debug\net8.0-windows\Evaluacion3.pdb
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.dll
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\refint\Evaluacion3.dll
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.pdb
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\Evaluacion3.genruntimeconfig.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\Evaluacion3\obj\Debug\net8.0-windows\ref\Evaluacion3.dll

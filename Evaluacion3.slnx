@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../registropemex/registropemex.csproj" />
+  <Project Path="Evaluacion3.csproj" />
+</Solution>
